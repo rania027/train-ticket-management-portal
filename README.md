@@ -1,4 +1,6 @@
-# Train Ticket Management Portal
+# Train Ticket Management Portal - Updated
+## Update
+This project was updated as part of the Git assignment.
 
 React + Vite + Supabase.
 
